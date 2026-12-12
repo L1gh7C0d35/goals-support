@@ -11,3 +11,18 @@ article{max-width:760px}article p{color:#cfd1d6;margin:12px 0 20px}article ul{co
 .notice{padding:17px 21px;border-radius:16px;border:1px solid #d9b97755;background:#d4b66a10;color:#e7dfcb;margin:24px 0}.notice strong{color:#f4dfaa}
 footer{border-top:1px solid #ffffff19;padding:27px 0 33px;font-size:13px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:17px;flex-wrap:wrap}footer a{color:#c7c0ac}
 @media(max-width:640px){main{padding:44px 0 50px}.grid{grid-template-columns:1fr}.card{padding:21px}.links{gap:14px}nav{align-items:flex-start}.lead{font-size:16px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Support-only topic index: no JavaScript or hidden guidance. */
+.support-article .support-topics{display:block;padding:16px 0 4px;margin:0}
+.support-article .support-topics h2{font-size:1.1rem;letter-spacing:0;margin:0 0 10px}
+.support-article .support-topic-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:0}
+.support-article .support-topic-links li{margin:0;min-width:0}
+.support-article .support-topic-links a{display:flex;align-items:center;justify-content:space-between;gap:7px;min-height:44px;height:100%;padding:10px 12px;border:1px solid #ffffff20;border-radius:11px;background:var(--panel);font-size:.94rem;line-height:1.25;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.support-article .support-topic-links a span{flex:none;font-size:14px;color:var(--gold)}
+.support-article .support-topic-links a:hover{border-color:var(--gold);background:var(--panel2)}
+.support-article .support-safety{font-size:.88rem;line-height:1.5;color:var(--muted);margin:14px 0 0}
+.support-article section[id]{scroll-margin-top:24px}
+.support-article section[id]:focus-visible{outline:2px solid var(--gold);outline-offset:6px;border-radius:3px}
+@media(max-width:360px){.support-article .support-topic-links a{padding:10px 8px;font-size:.87rem}}
+
+@media(max-width:640px){main.support-main{padding-top:24px}.support-article .eyebrow{margin:0 0 10px}.support-article h1{margin-bottom:14px}.support-article .lead{margin:10px 0 10px}.support-article .support-topics{padding-top:8px}.support-article .support-safety{margin-top:10px}}
